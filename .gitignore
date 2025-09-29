@@ -1,0 +1,12 @@
+# Ambientes virtuais
+.venv/
+venv/
+.conda/
+envs/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Pasta de configuração do PyCharm
+.idea/
